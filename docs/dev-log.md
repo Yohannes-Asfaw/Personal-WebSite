@@ -6,3 +6,4 @@ Progress notes while building the portfolio.
 - Refined hero copy and call-to-action buttons.
 - Improved navbar link hover states.
 - Tuned color tokens for light mode.
+- Tuned color tokens for dark mode.
