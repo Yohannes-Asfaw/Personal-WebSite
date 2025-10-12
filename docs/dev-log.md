@@ -7,3 +7,4 @@ Progress notes while building the portfolio.
 - Improved navbar link hover states.
 - Tuned color tokens for light mode.
 - Tuned color tokens for dark mode.
+- Adjusted section spacing on mobile.
