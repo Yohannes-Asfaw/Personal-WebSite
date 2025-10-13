@@ -8,3 +8,4 @@ Progress notes while building the portfolio.
 - Tuned color tokens for light mode.
 - Tuned color tokens for dark mode.
 - Adjusted section spacing on mobile.
+- Polished about section metrics cards.
