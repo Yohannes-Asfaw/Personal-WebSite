@@ -10,3 +10,4 @@ Progress notes while building the portfolio.
 - Adjusted section spacing on mobile.
 - Polished about section metrics cards.
 - Updated experience tab panel transitions.
+- Improved project card hover effects.
