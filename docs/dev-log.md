@@ -11,3 +11,4 @@ Progress notes while building the portfolio.
 - Polished about section metrics cards.
 - Updated experience tab panel transitions.
 - Improved project card hover effects.
+- Refined contact form focus styles.
