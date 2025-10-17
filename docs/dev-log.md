@@ -12,3 +12,4 @@ Progress notes while building the portfolio.
 - Updated experience tab panel transitions.
 - Improved project card hover effects.
 - Refined contact form focus styles.
+- Optimized 3D scene lighting for dark mode.
