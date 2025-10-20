@@ -14,3 +14,4 @@ Progress notes while building the portfolio.
 - Refined contact form focus styles.
 - Optimized 3D scene lighting for dark mode.
 - Optimized 3D scene lighting for light mode.
+- Reduced hero canvas DPR for performance.
