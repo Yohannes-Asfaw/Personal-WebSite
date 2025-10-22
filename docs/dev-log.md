@@ -16,3 +16,4 @@ Progress notes while building the portfolio.
 - Optimized 3D scene lighting for light mode.
 - Reduced hero canvas DPR for performance.
 - Updated resume content and achievements.
+- Fixed responsive grid on projects section.
