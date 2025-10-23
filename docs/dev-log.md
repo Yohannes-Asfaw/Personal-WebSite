@@ -17,3 +17,4 @@ Progress notes while building the portfolio.
 - Reduced hero canvas DPR for performance.
 - Updated resume content and achievements.
 - Fixed responsive grid on projects section.
+- Aligned footer links and social icons.
