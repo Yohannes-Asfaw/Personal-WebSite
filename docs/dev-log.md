@@ -18,3 +18,4 @@ Progress notes while building the portfolio.
 - Updated resume content and achievements.
 - Fixed responsive grid on projects section.
 - Aligned footer links and social icons.
+- Improved skills pill wrapping on small screens.
