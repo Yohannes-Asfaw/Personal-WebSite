@@ -20,3 +20,4 @@ Progress notes while building the portfolio.
 - Aligned footer links and social icons.
 - Improved skills pill wrapping on small screens.
 - Refined gradient accents across headings.
+- Cleaned up unused component imports.
