@@ -21,3 +21,4 @@ Progress notes while building the portfolio.
 - Improved skills pill wrapping on small screens.
 - Refined gradient accents across headings.
 - Cleaned up unused component imports.
+- Updated README with setup instructions.
