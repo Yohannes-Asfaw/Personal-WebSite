@@ -22,3 +22,4 @@ Progress notes while building the portfolio.
 - Refined gradient accents across headings.
 - Cleaned up unused component imports.
 - Updated README with setup instructions.
+- Smoothed scroll padding for fixed navbar.
