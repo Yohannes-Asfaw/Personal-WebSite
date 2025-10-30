@@ -23,3 +23,4 @@ Progress notes while building the portfolio.
 - Cleaned up unused component imports.
 - Updated README with setup instructions.
 - Smoothed scroll padding for fixed navbar.
+- Adjusted experience panel on tablet widths.
