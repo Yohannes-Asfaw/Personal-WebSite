@@ -24,3 +24,4 @@ Progress notes while building the portfolio.
 - Updated README with setup instructions.
 - Smoothed scroll padding for fixed navbar.
 - Adjusted experience panel on tablet widths.
+- Improved form placeholder contrast.
