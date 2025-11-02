@@ -25,3 +25,4 @@ Progress notes while building the portfolio.
 - Smoothed scroll padding for fixed navbar.
 - Adjusted experience panel on tablet widths.
 - Improved form placeholder contrast.
+- Updated favicon gradient colors.
