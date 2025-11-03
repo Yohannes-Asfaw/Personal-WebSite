@@ -26,3 +26,4 @@ Progress notes while building the portfolio.
 - Adjusted experience panel on tablet widths.
 - Improved form placeholder contrast.
 - Updated favicon gradient colors.
+- Refined hero badge styling.
