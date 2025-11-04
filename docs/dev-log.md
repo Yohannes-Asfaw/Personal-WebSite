@@ -27,3 +27,4 @@ Progress notes while building the portfolio.
 - Improved form placeholder contrast.
 - Updated favicon gradient colors.
 - Refined hero badge styling.
+- Tweaked section eyebrow labels.
