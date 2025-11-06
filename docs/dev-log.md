@@ -28,3 +28,4 @@ Progress notes while building the portfolio.
 - Updated favicon gradient colors.
 - Refined hero badge styling.
 - Tweaked section eyebrow labels.
+- Improved metric card number animation.
