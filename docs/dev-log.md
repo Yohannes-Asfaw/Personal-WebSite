@@ -30,3 +30,4 @@ Progress notes while building the portfolio.
 - Tweaked section eyebrow labels.
 - Improved metric card number animation.
 - Updated project role labels.
+- Refined border colors in dark theme.
