@@ -31,3 +31,4 @@ Progress notes while building the portfolio.
 - Improved metric card number animation.
 - Updated project role labels.
 - Refined border colors in dark theme.
+- Refined border colors in light theme.
