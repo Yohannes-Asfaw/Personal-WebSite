@@ -34,3 +34,4 @@ Progress notes while building the portfolio.
 - Refined border colors in light theme.
 - Adjusted hero split layout breakpoints.
 - Improved theme toggle accessibility label.
+- Updated social links in footer.
