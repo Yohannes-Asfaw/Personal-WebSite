@@ -35,3 +35,4 @@ Progress notes while building the portfolio.
 - Adjusted hero split layout breakpoints.
 - Improved theme toggle accessibility label.
 - Updated social links in footer.
+- Polished contact details icon alignment.
