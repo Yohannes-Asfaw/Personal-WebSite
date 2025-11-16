@@ -37,3 +37,4 @@ Progress notes while building the portfolio.
 - Updated social links in footer.
 - Polished contact details icon alignment.
 - Refined dev log and documentation notes.
+- Minor CSS cleanup in navbar.
