@@ -39,3 +39,4 @@ Progress notes while building the portfolio.
 - Refined dev log and documentation notes.
 - Minor CSS cleanup in navbar.
 - Minor CSS cleanup in hero.
+- Minor CSS cleanup in about section.
