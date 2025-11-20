@@ -40,3 +40,4 @@ Progress notes while building the portfolio.
 - Minor CSS cleanup in navbar.
 - Minor CSS cleanup in hero.
 - Minor CSS cleanup in about section.
+- Minor CSS cleanup in experience section.
