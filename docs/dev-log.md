@@ -44,3 +44,4 @@ Progress notes while building the portfolio.
 - Minor CSS cleanup in projects section.
 - Minor CSS cleanup in contact section.
 - Removed box shadow from hero visual container.
+- Final content pass on about summary.
