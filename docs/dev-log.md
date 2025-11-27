@@ -46,3 +46,4 @@ Progress notes while building the portfolio.
 - Removed box shadow from hero visual container.
 - Final content pass on about summary.
 - Final content pass on project descriptions.
+- Final content pass on experience highlights.
