@@ -48,3 +48,4 @@ Progress notes while building the portfolio.
 - Final content pass on project descriptions.
 - Final content pass on experience highlights.
 - Prepared production build configuration.
+- Verified responsive layout at 480px.
