@@ -50,3 +50,4 @@ Progress notes while building the portfolio.
 - Prepared production build configuration.
 - Verified responsive layout at 480px.
 - Verified responsive layout at 768px.
+- Verified responsive layout at 1024px.
