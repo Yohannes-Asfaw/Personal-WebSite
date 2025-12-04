@@ -52,3 +52,4 @@ Progress notes while building the portfolio.
 - Verified responsive layout at 768px.
 - Verified responsive layout at 1024px.
 - Final polish before release.
+- Release candidate for personal portfolio.
