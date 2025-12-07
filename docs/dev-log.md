@@ -54,3 +54,4 @@ Progress notes while building the portfolio.
 - Final polish before release.
 - Release candidate for personal portfolio.
 - Launch personal portfolio site.
+- Post-launch style tweaks.
