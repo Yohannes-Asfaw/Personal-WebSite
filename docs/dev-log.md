@@ -55,3 +55,4 @@ Progress notes while building the portfolio.
 - Release candidate for personal portfolio.
 - Launch personal portfolio site.
 - Post-launch style tweaks.
+- Post-launch copy tweaks.
