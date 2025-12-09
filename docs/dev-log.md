@@ -56,3 +56,4 @@ Progress notes while building the portfolio.
 - Launch personal portfolio site.
 - Post-launch style tweaks.
 - Post-launch copy tweaks.
+- Post-launch accessibility review notes.
