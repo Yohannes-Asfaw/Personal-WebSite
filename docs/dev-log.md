@@ -57,3 +57,4 @@ Progress notes while building the portfolio.
 - Post-launch style tweaks.
 - Post-launch copy tweaks.
 - Post-launch accessibility review notes.
+- Post-launch performance check.
