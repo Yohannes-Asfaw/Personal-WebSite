@@ -60,3 +60,4 @@ Progress notes while building the portfolio.
 - Post-launch performance check.
 - December maintenance update.
 - December content refresh.
+- Year-end portfolio polish.
