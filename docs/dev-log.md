@@ -61,3 +61,4 @@ Progress notes while building the portfolio.
 - December maintenance update.
 - December content refresh.
 - Year-end portfolio polish.
+- Sync project docs with latest UI.
