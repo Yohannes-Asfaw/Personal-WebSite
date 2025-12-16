@@ -62,3 +62,4 @@ Progress notes while building the portfolio.
 - December content refresh.
 - Year-end portfolio polish.
 - Sync project docs with latest UI.
+- Sync resume data with latest roles.
