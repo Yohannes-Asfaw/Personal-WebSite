@@ -63,3 +63,4 @@ Progress notes while building the portfolio.
 - Year-end portfolio polish.
 - Sync project docs with latest UI.
 - Sync resume data with latest roles.
+- Holiday UI refinements.
