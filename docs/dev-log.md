@@ -65,3 +65,4 @@ Progress notes while building the portfolio.
 - Sync resume data with latest roles.
 - Holiday UI refinements.
 - End of year build verification.
+- Archive Q4 development notes.
