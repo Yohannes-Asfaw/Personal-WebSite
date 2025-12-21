@@ -66,3 +66,4 @@ Progress notes while building the portfolio.
 - Holiday UI refinements.
 - End of year build verification.
 - Archive Q4 development notes.
+- Prepare repository for public release.
