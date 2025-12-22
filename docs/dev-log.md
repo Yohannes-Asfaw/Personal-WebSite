@@ -67,3 +67,4 @@ Progress notes while building the portfolio.
 - End of year build verification.
 - Archive Q4 development notes.
 - Prepare repository for public release.
+- Update development log for December.
