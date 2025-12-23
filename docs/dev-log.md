@@ -68,3 +68,4 @@ Progress notes while building the portfolio.
 - Archive Q4 development notes.
 - Prepare repository for public release.
 - Update development log for December.
+- Finalize README deployment notes.
